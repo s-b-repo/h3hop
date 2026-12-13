@@ -5,4 +5,4 @@ The package splits into a LIGHT track (stdlib-only, runs anywhere) and a HEAVY t
 this package imports cleanly without the ML stack installed.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
